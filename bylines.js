@@ -3,6 +3,7 @@
 // { title: "Article title", publication: "Publication Name", url: "https://...", date: "YYYY-MM-DD" }
 
 var BYLINES = [
+  { title: 'Progressives hold on to lead in Council race', publication: 'ChicoSol', url: 'https://chicosol.org/2026/11/10/progressives-hold-on-to-lead-in-council-race/', date: '2026-11-10' },
   { title: 'Police union makes record election contribution', publication: 'ChicoSol', url: 'https://chicosol.org/2026/11/01/__trashed/', date: '2026-11-01' },
   { title: 'Neglect and tragedy in Butte County Jail', publication: 'ChicoSol', url: 'https://chicosol.org/2026/10/28/neglect-and-tragedy-in-butte-county-jail/', date: '2026-10-28' },
   { title: 'High gas prices force drivers to sacrifice and strategize', publication: 'ChicoSol', url: 'https://chicosol.org/2026/10/25/high-gas-prices-force-drivers-to-sacrifice-and-strategize/', date: '2026-10-25' },
